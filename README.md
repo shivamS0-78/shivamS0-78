@@ -14,8 +14,6 @@ I'm a developer focused on **Golang backend development** and building reliable,
 
 # 💻 Tech Stack
 
-# 💻 Tech Stack
-
 <p align="center">
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
