@@ -1,12 +1,11 @@
 # About Me
 
-I'm a developer focused on **Golang backend development** and building reliable, scalable systems.
+Hey folks, I'm Shivam, a 2nd year Undergrad working in Backend Engineering with Go. My main focus is building reliable, scalable systems, and I'm diving deep into Cloud Infrastructure, DevOps, and Kubernetes.
 
-- Developing and contributing to **Go-based projects**
-- Interested in **Backend Engineering, Distributed Systems & Networking**
-- Exploring **Cloud Infrastructure, DevOps & Kubernetes**
-- Actively exploring and contributing to **open-source projects**
-- How to reach me : shivam91066@gmail.com
+Developing and contributing to Go-based projects and OpenTelemetry
+Interested in Backend Engineering, Distributed Systems & Networking
+Exploring Kubernetes, containerization & cloud-native tooling
+How to reach me: shivam91066@gmail.com
 
 ## Socials
 
